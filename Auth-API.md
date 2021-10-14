@@ -1,10 +1,3 @@
-# Auth API Document
-
-## Table of contents
-
-* [Đăng nhập](#đăng-nhập)
-* [Tạo code đăng ký cho User](#Tạo-code-đăng-ký)
-
 ## Đăng nhập
 
 ----
