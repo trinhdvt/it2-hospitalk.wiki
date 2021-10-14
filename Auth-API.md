@@ -49,6 +49,8 @@ Admin hoặc manager tạo code để cho user đăng ký.
 
 * **Method:** `POST`
 
+* **Header**: `Authorization: Bearer <jwt>`
+
 * **Request Params** `Content-Type: application/x-www-form-urlencoded`
 
   | Name          | Type     | Constraint      |
