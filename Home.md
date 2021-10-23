@@ -28,4 +28,4 @@ Welcome to the it2-hospitalk document!
   | ----------|:------     | -------- |
   | `admin1`  | `admin1`   | ADMIN    |
   | `manager1`| `manager1` | MANAGER  |
-  | `user1`   | `user1`    | USER     |
+  | `user123456`   | `user123456`    | USER     |
