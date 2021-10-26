@@ -101,10 +101,10 @@ Admin hoặc manager có thể xem danh sách các code đã tạo nhưng chưa 
 
 * **Request Params** 
 
-  | Name          | Type     | Default              |
-  | ----------    |:------:  | ------------         |
-  | `page`        | `string` | 0 (page index)       |
-  | `size`        | `string` | 10 (số lượng record) |
+  | Name          | Type  | Default              |
+  | ----------    |:---:  | ------------         |
+  | `page`        | `int` | 0 (page index)       |
+  | `size`        | `int` | 10 (số lượng record) |
 
 * **Success Response:**
 
