@@ -3,6 +3,8 @@
 ----
 * **Chỉ ADMIN** được phép lấy danh sách các Help message trong hệ thống
 
+* **MANAGER** được phép xem các help message mà mình đã tạo
+
 * **URL**: `/api/help`
 
 * **Method:** `GET`
@@ -78,3 +80,24 @@
 * **Error Response:**
 
     * **Code:** `403 FORBIDDEN` - Không có quyền (Không phải ADMIN hoặc MANAGER)
+
+
+## Lấy danh sách các Help message trong một bệnh viện
+
+----
+* **Chỉ ADMIN** được phép lấy danh sách các help message thuộc bệnh viện bất kì
+
+* **URL**: `/api/hospital/{hospitalId}/help`
+
+* **Method:** `GET`
+
+* **Header**: `Authorization: Bearer <jwt>`
+
+* **Request Params** 
+
+  | Name          | Type  | Default              |
+  | ----------    |:-----:| ------------         |
+  | `page`        | `int` | 0 (page index)       |
+  | `size`        | `int` | 10 (số lượng record) |
+
+* **Success Response:** Xem lại [ở trên](#lấy-danh-sách-các-help-message-trong-hệ-thống)
