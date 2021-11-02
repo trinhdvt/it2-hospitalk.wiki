@@ -16,7 +16,7 @@
   | Name          | Type  | Default              |
   | ----------    |:-----:| ------------         |
   | `page`        | `int` | 0 (page index)       |
-  | `size`        | `int` | 10 (số lượng record) |
+  | `size`        | `int` | 65535 (số lượng record) |
 
 * **Success Response:**
 
@@ -62,3 +62,23 @@
 * **Error Response:**
 
     * **Code:** `403 FORBIDDEN` - Không có quyền (Không phải ADMIN hoặc MANAGER)
+
+
+## Lấy danh sách các User trong một bệnh viện bất kỳ
+----
+* ADMIN được phép lấy danh sách toàn bộ User thuộc một bệnh viện bất kỳ
+
+* **URL**: `/api/hospital/{hospitalId}/user`
+
+* **Method:** `GET`
+
+* **Header**: `Authorization: Bearer <jwt>`
+
+* **Request Params** 
+
+  | Name          | Type  | Default              |
+  | ----------    |:-----:| ------------         |
+  | `page`        | `int` | 0 (page index)       |
+  | `size`        | `int` | 65535 (số lượng record) |
+
+* **Success Response:** Xem lại [ở trên](#lấy-danh-sách-các-user-trong-hệ-thống)
