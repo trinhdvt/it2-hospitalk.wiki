@@ -1,7 +1,7 @@
 ## Lấy danh sách các bệnh viện trong hệ thống
 
 ----
-* Chỉ ADMIN được phép sử dụng chức năng này
+* ~~Chỉ ADMIN~~ Ai cũng được phép sử dụng chức năng này
 
 * **URL**: `/api/hospital`
 
@@ -47,4 +47,4 @@
 
 * **Error Response:**
 
-    * **Code:** `403 FORBIDDEN` - Không có quyền (Không phải ADMIN)
+    * **Code:** ~~`403 FORBIDDEN` - Không có quyền (Không phải ADMIN)~~
